@@ -76,7 +76,7 @@ const Home = () => {
       {/* Interactive Connecting Particle Net Background */}
       <ParticlesNetwork />
 
-      <SectionWrapper id="home" className="relative z-10 w-full flex flex-col justify-center py-8 md:py-20">
+      <SectionWrapper id="home" className="relative z-10 w-full flex flex-col justify-center pt-24 pb-4 md:py-20">
         <div className="max-w-5xl mx-auto text-center flex flex-col items-center justify-center">
           {/* Eyebrow Badge */}
           <motion.div
