@@ -9,6 +9,7 @@ import mahmoodIntlImg from './assets/img/mahmood_intl.jpg';
 import framesImg from './assets/img/35frames.jpg';
 import travelCraftImg from './assets/img/travelcraft.jpg';
 import schoolPortalImg from './assets/img/school_portal.jpg';
+import apnaVideoCallImg from './assets/img/apna_videocall.jpg';
 import { TbBrandVscode, TbBinaryTree } from 'react-icons/tb';
 import { 
   SiTailwindcss, SiFramer, SiReactrouter, SiExpress, SiMongodb, SiPostgresql, SiTypescript, SiFigma, SiMysql, SiC, SiCplusplus 
@@ -88,6 +89,16 @@ export const portfolioData = {
   projects: [
     {
       id: 1,
+      title: 'Apna Video Call',
+      description: 'A full-stack Zoom-inspired video conferencing web application built with WebRTC and Socket.io. Features secure authentication and authorization, real-time online meetings, live screen sharing, in-meeting chat messaging, and meeting history tracking.',
+      category: 'Fullstack',
+      tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'WebRTC', 'Socket.io', 'CORS'],
+      image: apnaVideoCallImg,
+      liveUrl: 'https://apna-videocall-frontend-trjj.onrender.com/',
+      githubUrl: 'https://github.com/Minhaj-2003'
+    },
+    {
+      id: 2,
       title: 'Real-time Interactive Weather Checker',
       description: 'A responsive web application providing real-time weather details and multi-day forecasts. Search conditions for any city worldwide with a clean, intuitive interface across all devices.',
       category: 'Frontend',
@@ -97,7 +108,7 @@ export const portfolioData = {
       githubUrl: 'https://github.com/Minhaj-2003'
     },
     {
-      id: 2,
+      id: 3,
       title: 'AirBNB Clone',
       description: 'A full-stack property booking platform inspired by Airbnb. Features secure user authentication, interactive property listings, booking management, and a responsive glassmorphic UI.',
       category: 'Fullstack',
@@ -107,7 +118,7 @@ export const portfolioData = {
       githubUrl: 'https://github.com/Minhaj-2003'
     },
     {
-      id: 3,
+      id: 4,
       title: 'Mahmood International Trading',
       description: 'A global recruitment agency corporate portal supplying professional manpower staffing solutions. Features dynamic service pages, cv submissions database, and responsive dark panels.',
       category: 'Fullstack',
@@ -117,7 +128,7 @@ export const portfolioData = {
       githubUrl: 'https://github.com/Minhaj-2003'
     },
     {
-      id: 4,
+      id: 5,
       title: '35 Frames',
       description: 'A modern, media production and photography agency website showcasing premium cinematic portfolios. Built with custom media galleries, dynamic service packages, and a responsive dark panel layout.',
       category: 'Fullstack',
@@ -127,7 +138,7 @@ export const portfolioData = {
       githubUrl: 'https://github.com/Minhaj-2003'
     },
     {
-      id: 5,
+      id: 6,
       title: 'Travel Craft International',
       description: 'A premium travel agency booking portal catering to international tourism. Features dynamic travel package listings, destination filters, customized tour inquiries database, and a highly responsive design.',
       category: 'Fullstack',
@@ -137,7 +148,7 @@ export const portfolioData = {
       githubUrl: 'https://github.com/Minhaj-2003'
     },
     {
-      id: 6,
+      id: 7,
       title: 'Sohan Rai Public School',
       description: 'A comprehensive web portal for an educational institution. Features student admission inquiries, interactive notice boards, dynamic academic galleries, and a clean admin control panel.',
       category: 'Fullstack',

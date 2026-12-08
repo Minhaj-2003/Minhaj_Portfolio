@@ -11,19 +11,6 @@ const About = () => {
   const { resumeUrl } = portfolioData.personalInfo;
   const shouldReduceMotion = useReducedMotion();
 
-  // Floating decoration animation
-  const decoVariants = {
-    animate: {
-      y: [0, -10, 0],
-      rotate: [0, 5, 0],
-      transition: {
-        duration: 6,
-        repeat: Infinity,
-        ease: 'easeInOut'
-      }
-    }
-  };
-
   return (
     <SectionWrapper id="about">
       {/* Title Header */}
@@ -37,12 +24,9 @@ const About = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         {/* Profile Image Column (Left on Large, Top on Mobile) */}
         <div className="lg:col-span-5 flex justify-center relative">
-          {/* Animated Blob Background for Image */}
-          <div className="absolute inset-0 bg-gradient-to-tr from-brand-primary/10 to-brand-secondary/10 dark:from-brand-primary/20 dark:to-brand-secondary/20 rounded-3xl filter blur-xl scale-95" />
-
           {/* Decorative frame shifting container */}
           <motion.div
-            className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-2xl overflow-hidden shadow-2xl border-4 border-white dark:border-darkBg-card z-10 group"
+            className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-2xl overflow-hidden border-4 border-white dark:border-darkBg-card z-10 group"
             whileHover={shouldReduceMotion ? {} : { scale: 1.02 }}
           >
             {/* Visual shine overlay */}
@@ -54,15 +38,6 @@ const About = () => {
               loading="lazy"
             />
           </motion.div>
-
-          {/* Decorative floating dots pattern */}
-          {!shouldReduceMotion && (
-            <motion.div
-              variants={decoVariants}
-              animate="animate"
-              className="absolute -bottom-6 -left-6 w-20 h-20 bg-gradient-to-tr from-brand-primary to-brand-accent rounded-full opacity-20 filter blur-md -z-10"
-            />
-          )}
         </div>
 
         {/* Biography & Text Details (Right on Large) */}
